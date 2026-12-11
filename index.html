@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beckett Heinz</title>
+  <meta name="description" content="Design student">
+  <meta property="og:title" content="Beckett Heinz">
+  <meta property="og:description" content="Design student">
+  <meta property="og:image" content=""><!-- full image URL -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="wrap nav">
+    <a href="index.html" aria-label="Home"><img class="logo" src="images/logo.png" alt="Beckett Heinz logo"></a>
+    <nav aria-label="Main">
+      <a href="about.html">About</a>
+      <a href="playground.html">Playground</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1 class="home-title">I'm Beckett Heinz</h1>
+        <p class="twentytwopointtext">I'm a product designer passionate about UX<span class="blue-text-accent">,</span> accessibility<span class="blue-text-accent">,</span> and bringing fun and interactivity to digital experiences<span class="blue-text-accent">.</span> Currently <span class="blue-text-accent">-</span> <span class="blue-dot-underline">digital marketing coordinator</span> at The Grindstone<span class="blue-text-accent">,</span> international business and digital experience design student at MacEwan University<span class="blue-text-accent">,</span> building Daily Kanji.</p>
+      </div>
+
+      <div class="hero-anim" tabindex="0" role="img" aria-label="Monkey animation, plays on hover or focus">
+        <img class="still" src="images/monkeystill.png" alt="" width="545" height="630">
+        <img class="gif" src="" alt="" width="545" height="630">
+      </div>
+    </section>
+
+    <section aria-labelledby="work-title">
+      <h2 id="work-title">My work:</h2>
+      <div class="grid">
+        <a class="card" href="project/grindstone.html">
+          <img src="images/grindstone.jpg" alt="Grindstone website preview">
+          <h3>Grindstone Web Redesign</h3>
+          <p>Reducing friction in class checkout flows by 57% and crafting a mobile-responsive experience.</p>
+        </a>
+        <a class="card" href="project/calgarytoylibrary.html">
+          <img src="images/ctl.jpg" alt="Calgary Toy Library website preview">
+          <h3>Calgary Toy Library</h3>
+          <p>A web redesign for the Calgary Toy Library to help better inform while adhering to existing brand guidelines.</p>
+        </a>
+        <a class="card" href="project/spotifyvisualizeit.html">
+          <img src="images/spotify.jpg" alt="Spotify TV app preview">
+          <h3>Visualize It: Spotify TV App</h3>
+          <p>Enhancing the Spotify TV App's user experience through exploring user interactivity while listening.</p>
+        </a>
+        <a class="card" href="project/rascedmonton.html">
+          <img src="images/rasc.jpg" alt="RASC Edmonton website preview">
+          <h3>RASC Edmonton Site</h3>
+          <p>A website re-design focused on accessibility and streamlining the user experience for an astronomy organization.</p>
+        </a>
+      </div>
+    </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Connect with me</h2>
+        <p>Have questions about something I've worked on? Want to see more? Need help with a project? Send me a message!</p>
+      </div>
+      <form target="_blank" action="https://formsubmit.co/beckettheinz@gmail.com" method="POST">
+        <label for="name">Name</label>
+        <input id="name" type="text" name="Name" autocomplete="name" placeholder="Enter Name Here" required>
+        <label for="email">Email</label>
+        <input id="email" type="email" name="Email" autocomplete="email" placeholder="Enter Your Email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="Message" rows="7" placeholder="Type your message here" required></textarea>
+        <!-- Honeypot: bots fill it in, people never see it. Leave it empty. -->
+        <input type="text" name="_formsubmit_id" tabindex="-1" autocomplete="off" hidden>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Get in touch</p>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/beckett-heinz/"><img src="images/linkedin.png" alt="LinkedIn"></a>
+      <a href="mailto:beckettheinz@gmail.com"><img src="images/email.png" alt="Email"></a>
+      <a href="https://github.com/oatmiro"><img src="images/github.png" alt="GitHub"></a>
+    </div>
+    <p>© Beckett Heinz 2026</p>
+  </footer>
+</body>
+</html>
