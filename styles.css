@@ -157,3 +157,5 @@ figcaption { margin-top: var(--s1); color: var(--muted); font-size: .9375rem; }
 .twentytwopointtext {
   font-size: 22px;
 }
+
+.hero-anim dotlottie-wc { display: block; width: 100%; height: 100%; }

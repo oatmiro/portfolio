@@ -25,13 +25,12 @@
     <section class="hero">
       <div>
         <h1 class="home-title">I'm Beckett Heinz</h1>
-        <p class="twentytwopointtext">I'm a product designer passionate about UX<span class="blue-text-accent">,</span> accessibility<span class="blue-text-accent">,</span> and bringing fun and interactivity to digital experiences<span class="blue-text-accent">.</span> Currently <span class="blue-text-accent">-</span> <span class="blue-dot-underline">digital marketing coordinator</span> at The Grindstone<span class="blue-text-accent">,</span> international business and digital experience design student at MacEwan University<span class="blue-text-accent">,</span> building Daily Kanji.</p>
+        <p class="twentytwopointtext">I'm a product designer passionate about UX<span class="blue-text-accent">,</span> accessibility<span class="blue-text-accent">,</span> and bringing fun and interactivity to digital experiences<span class="blue-text-accent">.</span> Currently <span class="blue-text-accent">-</span> <span class="blue-dot-underline">digital marketing coordinator</span> at The Grindstone<span class="blue-text-accent">,</span> <span class="blue-dot-underline">international business and digital experience design student</span> at MacEwan University<span class="blue-text-accent">,</span> <span class="blue-dot-underline">building Daily Kanji.</span></p>
       </div>
 
-      <div class="hero-anim" tabindex="0" role="img" aria-label="Monkey animation, plays on hover or focus">
-        <img class="still" src="images/monkeystill.png" alt="" width="545" height="630">
-        <img class="gif" src="" alt="" width="545" height="630">
-      </div>
+      <div class="hero-anim" id="hero" tabindex="0" role="img" aria-label="Animation, plays on hover">
+  <dotlottie-wc src="images/hero.json" loop></dotlottie-wc>
+  </div>
     </section>
 
     <section aria-labelledby="work-title">
@@ -88,5 +87,16 @@
     </div>
     <p>© Beckett Heinz 2026</p>
   </footer>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-wc@0.12.2/dist/dotlottie-wc.js"></script>
+<script>
+  const box = document.getElementById('hero');
+  const wc = box.querySelector('dotlottie-wc');
+  const play  = () => wc.dotLottie && wc.dotLottie.play();
+  const reset = () => wc.dotLottie && wc.dotLottie.stop(); 
+  box.addEventListener('mouseenter', play);
+  box.addEventListener('mouseleave', reset);
+  box.addEventListener('focus', play);   
+  box.addEventListener('blur', reset);
+</script>
 </body>
 </html>
